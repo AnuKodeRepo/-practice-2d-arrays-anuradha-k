@@ -1,0 +1,26 @@
+Challenge 1: Student Scores
+We created a list (array) called allScores that holds three smaller lists inside it. Each inner list contains three numbers representing the test scores for one student.
+
+const allScores = [
+  [85, 90, 78], // Scores for Student 1
+  [92, 88, 95], // Scores for Student 2
+  [79, 84, 88]  // Scores for Student 3
+];
+
+
+Challenge 2: Build a Seating Grid
+We created a list called theaterSeating to represent a theater. It has three rows (inner lists), and each row has four seats labeled with letters and numbers.
+
+const theaterSeating = [
+  ["A1", "A2", "A3", "A4"], // Row 1
+  ["B1", "B2", "B3", "B4"], // Row 2
+  ["C1", "C2", "C3", "C4"]  // Row 3
+];
+
+Challenge 3: Form a Multi-Dimensional Contact List
+We created a list called contactsList that holds the information for two different people. Each person's info is stored in their own inner list containing their name, email, and phone number.
+
+const contactsList = [
+  ["Alice Smith", "alice@example.com", "555-0100"], // Contact 1
+  ["Bob Jones", "bob@example.com", "555-0200"]     // Contact 2
+];
